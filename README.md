@@ -1,16 +1,20 @@
-## Hi there 👋
+# Привет! Я Екатерина
 
-<!--
-**Katiiiaa/Katiiiaa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Я студентка Astana IT College. Изучаю программирование, веб-разработку и работу с базами данных. Развиваюсь в направлении Python-разработки.
 
-Here are some ideas to get you started:
+## Навыки
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Python, Flask, PostgreSQL
+- HTML, CSS, JavaScript
+- Git и GitHub
+- PyQt6, Qt Designer
+
+## Проекты
+
+- [Сайт-портфолио] https://github.com/Katiiiaa/Katiiiaa.github.oi
+- [Образовательная веб-платформа](https://github.com/Katiiiaa/Katiiiaa.github.oi)
+- [Калькулятор с графическим интерфейсом][(https://github.com/Katiiiaa/Katiiiaa.github.oi)
+
+## Контакты
+
+Связаться со мной можно через GitHub.
